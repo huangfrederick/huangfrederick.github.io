@@ -11,10 +11,10 @@ body {
   /* Space between lines of text. Try a number between 1.5 and 1.7 — a
      unitless number a multiple of the font size */
 
-  color: #688E8F;
+  color: #181819;
   /* Main text color. */
 
-  background-color: #ffffff;
+  background-color: #FDF6E3;
 
   max-width: 800px;
   /* Typical blog width is around 650px, spacious is closer to 900px. */
@@ -33,7 +33,7 @@ body {
    The nav bar is a full-width color strip with the links inside it
 ==================================================== */
 nav {
-  background-color: #C77548;
+  background-color: #859900;
   /* Banner color. */
 
   width: 100vw;
@@ -79,7 +79,7 @@ nav a:visited {
 }
 
 nav a:hover {
-  color: #f7c6a3;
+  color: #181819;
   /* Light peach when the mouse is over a nav link. */
 }
 
@@ -129,7 +129,7 @@ img {
 ==================================================== */
 a,
 a:visited {
-  color: #743C28;
+  color: #2AA198;
   /* Brown for links. Listing a:visited too stops links turning purple
      after someone has clicked them. */
 }
