@@ -33,7 +33,7 @@ body {
    The nav bar is a full-width color strip with the links inside it
 ==================================================== */
 nav {
-  background-color: #859900;
+  background-color: #5C844D;
   /* Banner color. */
 
   width: 100vw;
@@ -74,13 +74,13 @@ nav a:visited {
   /* Removes the underline. */
 
   color: #ffffff;
-  /* White links on the banner. Listing nav a:visited keeps them white
+  /* Color of links on the banner. Listing nav a:visited keeps them white
      after someone has clicked them. */
 }
 
 nav a:hover {
   color: #181819;
-  /* Light peach when the mouse is over a nav link. */
+  /* Link color when the mouse is over a nav link. */
 }
 
 
